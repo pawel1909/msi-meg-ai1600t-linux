@@ -1,0 +1,6 @@
+# 10 samples, a 10 s disconnect, then data. Synthetic data.
+values P=200 EFF=90 T=38 V12=12.05 I12=15 FAN=500
+repeat 9
+disconnect 10000
+values P=210 EFF=90 T=38 V12=12.05 I12=16 FAN=500
+repeat 1000

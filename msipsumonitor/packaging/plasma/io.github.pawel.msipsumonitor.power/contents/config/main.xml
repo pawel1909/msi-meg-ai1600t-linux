@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+
+  <group name="General">
+    <!-- Base address of the local psud API (without /api/v1). -->
+    <entry name="apiUrl" type="String">
+      <default>http://127.0.0.1:9187</default>
+    </entry>
+    <!-- Poll telemetry/latest and /health every N seconds (1-10). -->
+    <entry name="refreshInterval" type="Int">
+      <default>1</default>
+      <min>1</min>
+      <max>10</max>
+    </entry>
+    <!-- Parameter shown on the panel (id from ApiClient.js PARAMETERS). -->
+    <entry name="compactParameter" type="String">
+      <default>power</default>
+    </entry>
+    <!-- Tiles of the full view (ids from ApiClient.js PARAMETERS). -->
+    <entry name="fullParameters" type="StringList">
+      <default>power,efficiency,temperature,fan,v12,i12,energyToday,energyTotal</default>
+    </entry>
+    <!-- Left click action on the panel: "app" = open MsiPsuMonitor
+         (1.0.4 behaviour), "popup" = expand the full view. -->
+    <entry name="clickAction" type="String">
+      <default>app</default>
+    </entry>
+    <!-- Show a short state text next to the panel value (besides the icon). -->
+    <entry name="compactStateText" type="Bool">
+      <default>false</default>
+    </entry>
+    <!-- KDE notifications (Notifier.js, docs/PLASMA_WIDGET.md). -->
+    <entry name="notifyEnabled" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- New psud events from notifyMinLevel up (info, warning, critical). -->
+    <entry name="notifyEvents" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="notifyMinLevel" type="String">
+      <default>warning</default>
+    </entry>
+    <!-- PSU connection lost and restored. -->
+    <entry name="notifyCommunication" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- psud not answering for more than 30 s, then back. -->
+    <entry name="notifyService" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- At most one notification of a kind per N seconds; the rest is merged. -->
+    <entry name="notifyCooldownSeconds" type="Int">
+      <default>300</default>
+      <min>30</min>
+      <max>3600</max>
+    </entry>
+    <!-- Quiet hours (local time HH:MM, the range may cross midnight). -->
+    <entry name="quietHoursEnabled" type="Bool">
+      <default>false</default>
+    </entry>
+    <entry name="quietHoursStart" type="String">
+      <default>22:00</default>
+    </entry>
+    <entry name="quietHoursEnd" type="String">
+      <default>07:00</default>
+    </entry>
+    <entry name="quietHoursAllowCritical" type="Bool">
+      <default>true</default>
+    </entry>
+    <!-- Session start/stop button in the full view (writes to psud). -->
+    <entry name="sessionControls" type="Bool">
+      <default>false</default>
+    </entry>
+    <!-- Profile of a new session: idle, gaming, high_load, benchmark, custom. -->
+    <entry name="sessionProfile" type="String">
+      <default>custom</default>
+    </entry>
+  </group>
+</kcfg>

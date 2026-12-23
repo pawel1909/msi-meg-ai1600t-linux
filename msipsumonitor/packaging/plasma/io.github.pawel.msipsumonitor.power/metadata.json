@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "MsiPsuMonitor contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Shows MSI MEG Ai1600T power, temperature and state from the local psud API",
+        "Description[pl]": "Pokazuje moc, temperaturę i stan zasilacza MSI MEG Ai1600T z lokalnego API psud",
+        "EnabledByDefault": true,
+        "Icon": "io.github.pawel.msipsumonitor",
+        "Id": "io.github.pawel.msipsumonitor.power",
+        "License": "MIT",
+        "Name": "MSI PSU Power",
+        "Name[pl]": "Moc zasilacza MSI",
+        "Version": "2.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

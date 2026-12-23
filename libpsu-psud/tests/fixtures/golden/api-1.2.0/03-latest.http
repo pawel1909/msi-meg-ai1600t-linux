@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: no-store
+Connection: close
+Content-Length: 279
+
+{"connected":true,"telemetry":{"timestamp_utc":1705322095,"total_power_w":412,"efficiency_percent":92.125,"temperature_c":40,"rails":{"12v":{"voltage_v":12.0469,"current_a":30},"5v":{"voltage_v":5.02344,"current_a":2},"3v3":{"voltage_v":3.30859,"current_a":1.5}},"fan_rpm":800}}

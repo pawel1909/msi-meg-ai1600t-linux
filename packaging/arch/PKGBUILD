@@ -1,0 +1,71 @@
+# Maintainer: local MsiPsuSuite package (optional)
+#
+# An alternative to scripts/install-system-components.sh: a pacman package
+# built from THIS project directory (nothing is downloaded).
+#
+#   cd packaging/arch
+#   makepkg -si            # builds, tests and installs the package
+#
+# Choose ONE installation method. If MsiPsuSuite was installed with the
+# script, first run: sudo sh ../../scripts/uninstall.sh (data stays),
+# otherwise pacman reports file conflicts (/usr/bin/psud etc.).
+# Description: docs/INSTALLATION_ARCH.md, section "pacman package".
+
+pkgname=msipsusuite
+pkgver=1.9.0
+pkgrel=1
+pkgdesc='Linux monitor for the MSI MEG Ai1600T PSU: psud (daemon), psuctl, libpsu, MsiPsuMonitor'
+arch=('x86_64' 'aarch64')
+url='file:///usr/share/doc/msipsusuite'
+license=('MIT')
+depends=('libusb' 'sqlite' 'glfw' 'libglvnd' 'curl' 'hicolor-icon-theme' 'systemd')
+makedepends=('cmake' 'nlohmann-json' 'pkgconf' 'gcc' 'make')
+optdepends=('plasma-workspace: Plasma widget (installed per user: scripts/install-user-widget.sh)'
+            'xdg-utils: msipsumonitor:// registration by the widget script')
+backup=('etc/psud.conf' 'etc/psud.d/rules.conf')
+install=msipsusuite.install
+source=()
+sha256sums=()
+
+_project="$startdir/../.."
+
+prepare() {
+    # Copy the sources to $srcdir - building does not change the project directory.
+    rm -rf "$srcdir/MsiPsuSuite"
+    mkdir -p "$srcdir/MsiPsuSuite"
+    cp -a "$_project/libpsu-psud" "$_project/msipsumonitor" "$_project/scripts" \
+        "$_project/docs" "$_project/LICENSE" "$_project/THIRD_PARTY_LICENSES.md" \
+        "$_project/VERSION" "$srcdir/MsiPsuSuite/"
+    rm -rf "$srcdir"/MsiPsuSuite/libpsu-psud/build* "$srcdir"/MsiPsuSuite/msipsumonitor/build*
+}
+
+build() {
+    cd "$srcdir/MsiPsuSuite"
+    make -C libpsu-psud
+    cmake -S msipsumonitor -B msipsumonitor/build-pkg \
+        -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr -DMSIPSU_BUILD_TESTS=ON
+    cmake --build msipsumonitor/build-pkg
+}
+
+check() {
+    cd "$srcdir/MsiPsuSuite"
+    make -C libpsu-psud test
+    ctest --test-dir msipsumonitor/build-pkg --output-on-failure
+}
+
+package() {
+    cd "$srcdir/MsiPsuSuite"
+    # The Makefile does not overwrite an existing etc/psud.conf; $pkgdir has none.
+    make -C libpsu-psud install DESTDIR="$pkgdir" PREFIX=/usr SYSCONFDIR=/etc
+    DESTDIR="$pkgdir" cmake --install msipsumonitor/build-pkg
+    install -Dm644 libpsu-psud/config/rules.conf "$pkgdir/etc/psud.d/rules.conf"
+    install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+    install -Dm644 THIRD_PARTY_LICENSES.md "$pkgdir/usr/share/licenses/$pkgname/THIRD_PARTY_LICENSES.md"
+    install -Dm644 VERSION "$pkgdir/usr/share/msipsusuite/VERSION"
+    install -d "$pkgdir/usr/share/doc/msipsusuite"
+    cp -a docs/*.md "$pkgdir/usr/share/doc/msipsusuite/"
+    # Plasma widget and user scripts (installed per user).
+    install -d "$pkgdir/usr/share/msipsusuite/widget"
+    cp -a msipsumonitor/packaging/plasma/io.github.pawel.msipsumonitor.power \
+        "$pkgdir/usr/share/msipsusuite/widget/"
+}

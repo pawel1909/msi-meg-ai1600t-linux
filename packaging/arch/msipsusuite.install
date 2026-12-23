@@ -1,0 +1,30 @@
+# pacman scriptlets of the msipsusuite package.
+# The psud user (sysusers), udev rules, daemon-reload, the .desktop database
+# and icons are refreshed by pacman hooks (systemd, udev, desktop-file-utils,
+# gtk-update-icon-cache), so there are only messages and the time zone here.
+
+post_install() {
+    echo '==> Start the service:  sudo systemctl enable --now psud.service'
+    echo '==> Plasma widget (without sudo): kpackagetool6 --type Plasma/Applet --install /usr/share/msipsusuite/widget/io.github.pawel.msipsumonitor.power'
+    echo '    and: xdg-mime default io.github.pawel.msipsumonitor.desktop x-scheme-handler/msipsumonitor'
+    echo '==> Check: psuctl diagnose'
+}
+
+post_upgrade() {
+    # Time zone: up to psud 1.8.0 the unit had Environment=TZ=Europe/Warsaw.
+    if ! grep -Eq '^[[:space:]]*timezone[[:space:]]*=' /etc/psud.conf 2>/dev/null &&
+       [ "$(vercmp "$2" 1.9.0)" -lt 0 ]; then
+        echo '==> NOTE: psud 1.9.0 uses the system time zone. The previous unit set'
+        echo '    Europe/Warsaw. To keep the day boundaries, add to /etc/psud.conf:'
+        echo '        timezone = Europe/Warsaw'
+    fi
+    echo '==> After the upgrade: sudo systemctl restart psud.service; psuctl diagnose'
+}
+
+pre_remove() {
+    systemctl disable --now psud.service >/dev/null 2>&1 || true
+}
+
+post_remove() {
+    echo '==> The database in /var/lib/psud was kept. A modified configuration (if any) is in /etc/psud.conf.pacsave.'
+}

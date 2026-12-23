@@ -1,0 +1,3 @@
+module org.kde.notification
+Notification 1.0 Notification.qml
+singleton NotificationLog 1.0 NotificationLog.qml

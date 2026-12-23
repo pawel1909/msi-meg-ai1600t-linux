@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: no-store
+Connection: close
+
+{"telemetry":[{"timestamp_utc":1705322090,"total_power_w":1.23457e+08,"efficiency_percent":1e-07,"temperature_c":1e+21,"voltage_12v":12,"current_12v":30,"voltage_5v":5,"current_5v":2,"voltage_3v3":3.3,"current_3v3":1.5,"fan_rpm":800}]}

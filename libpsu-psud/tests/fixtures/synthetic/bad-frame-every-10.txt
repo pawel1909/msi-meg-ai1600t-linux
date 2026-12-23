@@ -1,0 +1,4 @@
+# Every tenth response has a wrong echo. Synthetic data.
+values P=300 EFF=91 T=40 V12=12.03 I12=24 FAN=600
+repeat 8
+garbage

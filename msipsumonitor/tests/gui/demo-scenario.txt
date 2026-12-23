@@ -1,0 +1,8 @@
+# GUI demo scenario (synthetic data, not from a PSU).
+# Moderate load with a temperature of 72 C (above the 70 C warning
+# threshold), so after 10 s psud opens an active temperature_high event.
+values P=412.0 EFF=92.1 T=72.0 V12=12.08 I12=31.2 V5=5.02 I5=1.5 V33=3.31 I33=1.0 FAN=620
+values P=418.0 EFF=92.1 T=72.1 V12=12.08 I12=31.7 V5=5.02 I5=1.5 V33=3.31 I33=1.0 FAN=624
+values P=405.0 EFF=92.0 T=72.2 V12=12.08 I12=30.7 V5=5.02 I5=1.5 V33=3.31 I33=1.0 FAN=622
+values P=431.0 EFF=92.2 T=72.2 V12=12.07 I12=32.6 V5=5.02 I5=1.5 V33=3.31 I33=1.0 FAN=626
+values P=409.0 EFF=92.1 T=72.1 V12=12.08 I12=31.0 V5=5.02 I5=1.5 V33=3.31 I33=1.0 FAN=621

@@ -1,0 +1,64 @@
+[Unit]
+Description=MSI PSU telemetry daemon
+After=local-fs.target
+
+[Service]
+# psud >= 1.9.0 reads /etc/psud.conf itself (key = value; the old
+# PSUD_OPTIONS="..." line still works) and reports readiness and the
+# watchdog through sd_notify. Time zone: the timezone key in /etc/psud.conf
+# (missing = system zone); the old Environment=TZ=... was removed -
+# the installer moves it into the configuration file.
+Type=notify
+NotifyAccess=main
+ExecStart=/usr/bin/psud --config /etc/psud.conf
+# A hung measurement loop (no ping for 30 s) restarts the service.
+WatchdogSec=30s
+Restart=on-failure
+RestartSec=5s
+TimeoutStartSec=120s
+TimeoutStopSec=15s
+User=psud
+Group=psud
+
+StateDirectory=psud
+StateDirectoryMode=0750
+UMask=0027
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+# Other processes are hidden in /proc; only the system calls typical for
+# services are allowed (libusb, SQLite, sockets, timers).
+ProtectProc=invisible
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+SystemCallArchitectures=native
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+# libusb built with udev support uses an AF_NETLINK socket for device events.
+# AF_UNIX: also the sd_notify socket.
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK
+# The API accepts IP traffic only from this computer (a second layer on top
+# of listening on 127.0.0.1 and the Host header check). Listening elsewhere
+# (allow_non_loopback) also requires overriding these lines in a drop-in.
+IPAddressAllow=localhost
+IPAddressDeny=any
+# DevicePolicy=closed blocked libusb on the tested Arch/Plasma setup.
+# The udev rule and the psud group still restrict access to the one device.
+# Trying DevicePolicy=closed: docs/OPERATIONS_AND_SECURITY.md.
+DevicePolicy=auto
+DeviceAllow=char-usb_device rw
+
+[Install]
+WantedBy=multi-user.target

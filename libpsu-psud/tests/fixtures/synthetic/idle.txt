@@ -1,0 +1,4 @@
+# Idle: about 60 W, fan stopped (Zero RPM). Synthetic data.
+values P=60 EFF=86 T=33 V12=12.05 I12=4.2 V5=5.02 I5=1.1 V33=3.31 I33=0.9 FAN=0
+values P=61 EFF=86 T=33 V12=12.04 I12=4.3 V5=5.02 I5=1.1 V33=3.31 I33=0.9 FAN=0
+values P=59 EFF=85.5 T=33 V12=12.05 I12=4.1 V5=5.02 I5=1.0 V33=3.31 I33=0.9 FAN=0

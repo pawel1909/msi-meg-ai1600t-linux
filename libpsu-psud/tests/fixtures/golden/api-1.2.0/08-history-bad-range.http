@@ -1,0 +1,7 @@
+HTTP/1.1 400 Bad Request
+Content-Type: application/json
+Cache-Control: no-store
+Connection: close
+Content-Length: 55
+
+{"error":"expected from>=0, to>=from, limit=1..10000"}

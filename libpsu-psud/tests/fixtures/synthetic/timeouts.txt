@@ -1,0 +1,8 @@
+# 5 samples, 3 timeouts (each ends in a reconnect with a growing delay of
+# 1, 2, 4 s, as in 1.2.0), then data. Synthetic data.
+values P=150 EFF=89 T=36 FAN=400
+repeat 4
+timeout
+repeat 2
+values P=155 EFF=89 T=36 FAN=400
+repeat 1000

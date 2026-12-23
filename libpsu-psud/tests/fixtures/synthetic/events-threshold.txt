@@ -1,0 +1,15 @@
+# Temperature 80 C for 5 s (at 200 ms) and 5 frames with a physically
+# impossible power (5000 W, hard flag). With rules using
+# min_duration = 1 s: one temperature_high threshold event (with a start
+# and an end) and one invalid_reading event; the power_high threshold does
+# not react to rejected samples. Synthetic data.
+values P=300 EFF=91 T=40 V12=12.03 I12=24 FAN=600
+repeat 24
+values P=300 EFF=91 T=80 V12=12.03 I12=24 FAN=900
+repeat 24
+values P=300 EFF=91 T=40 V12=12.03 I12=24 FAN=600
+repeat 24
+values P=5000 EFF=91 T=40 V12=12.03 I12=24 FAN=600
+repeat 4
+values P=300 EFF=91 T=40 V12=12.03 I12=24 FAN=600
+repeat 20000

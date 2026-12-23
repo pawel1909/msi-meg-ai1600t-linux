@@ -1,0 +1,506 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the io.github.pawel.msipsumonitor.power package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: io.github.pawel.msipsumonitor.power\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: ../config/config.qml:6
+msgid "General"
+msgstr ""
+
+#: CompactRepresentation.qml:42
+msgid "%1: %2, %3"
+msgstr ""
+
+#: FullRepresentation.qml:83
+msgid "SIMULATOR"
+msgstr ""
+
+#: FullRepresentation.qml:147
+msgid "%1 active event"
+msgid_plural "%1 active events"
+msgstr[0] ""
+msgstr[1] ""
+
+#: FullRepresentation.qml:192
+msgid "Session: %1"
+msgstr ""
+
+#: FullRepresentation.qml:194
+msgid "Session %1 · %2"
+msgstr ""
+
+#: FullRepresentation.qml:201
+msgid "Start"
+msgstr ""
+
+#: FullRepresentation.qml:201
+msgid "Stop"
+msgstr ""
+
+#: FullRepresentation.qml:205
+msgid "psud runs read-only (--api-read-only)."
+msgstr ""
+
+#: FullRepresentation.qml:206
+msgid "Stop the measurement session"
+msgstr ""
+
+#: FullRepresentation.qml:207
+msgid "Start a measurement session"
+msgstr ""
+
+#: FullRepresentation.qml:232
+msgid "Sample %1"
+msgstr ""
+
+#: FullRepresentation.qml:234
+msgid "psud %1"
+msgstr ""
+
+#: FullRepresentation.qml:245
+msgid "Refresh"
+msgstr ""
+
+#: FullRepresentation.qml:258
+msgid "Open monitor"
+msgstr ""
+
+#: configGeneral.qml:40 main.qml:170
+msgid "Power"
+msgstr ""
+
+#: configGeneral.qml:41 main.qml:171
+msgid "Efficiency"
+msgstr ""
+
+#: configGeneral.qml:42 main.qml:172
+msgid "Input power (est.)"
+msgstr ""
+
+#: configGeneral.qml:43 main.qml:173
+msgid "Temperature"
+msgstr ""
+
+#: configGeneral.qml:44 main.qml:174
+msgid "Fan"
+msgstr ""
+
+#: configGeneral.qml:45 main.qml:175
+msgid "12 V voltage"
+msgstr ""
+
+#: configGeneral.qml:46 main.qml:176
+msgid "12 V current"
+msgstr ""
+
+#: configGeneral.qml:47 main.qml:177
+msgid "5 V voltage"
+msgstr ""
+
+#: configGeneral.qml:48 main.qml:178
+msgid "5 V current"
+msgstr ""
+
+#: configGeneral.qml:49 main.qml:179
+msgid "3.3 V voltage"
+msgstr ""
+
+#: configGeneral.qml:50 main.qml:180
+msgid "3.3 V current"
+msgstr ""
+
+#: configGeneral.qml:51 main.qml:181
+msgid "Energy today"
+msgstr ""
+
+#: configGeneral.qml:52 main.qml:182
+msgid "Energy total"
+msgstr ""
+
+#: configGeneral.qml:59 main.qml:244
+msgid "Idle"
+msgstr ""
+
+#: configGeneral.qml:60 main.qml:245
+msgid "Gaming"
+msgstr ""
+
+#: configGeneral.qml:61 main.qml:246
+msgid "High load"
+msgstr ""
+
+#: configGeneral.qml:62 main.qml:247
+msgid "Benchmark"
+msgstr ""
+
+#: configGeneral.qml:63 main.qml:248
+msgid "Custom"
+msgstr ""
+
+#: configGeneral.qml:96
+msgid "psud API address:"
+msgstr ""
+
+#: configGeneral.qml:109
+msgid "Invalid address. Use the form http://127.0.0.1:9187 (no path). The default address will be used."
+msgstr ""
+
+#: configGeneral.qml:111
+msgid "Not a local address. psud accepts only 127.0.0.1, localhost or [::1] unless started with --allow-non-loopback."
+msgstr ""
+
+#: configGeneral.qml:118
+msgid "Refresh every:"
+msgstr ""
+
+#: configGeneral.qml:121 configGeneral.qml:238
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: configGeneral.qml:131
+msgid "Shown on the panel:"
+msgstr ""
+
+#: configGeneral.qml:141
+msgid "Show state name next to the value when there is a problem"
+msgstr ""
+
+#: configGeneral.qml:149
+msgid "Tiles in the popup:"
+msgstr ""
+
+#: configGeneral.qml:169
+msgid "Left click on the panel:"
+msgstr ""
+
+#: configGeneral.qml:170 main.qml:110
+msgid "Open MSI PSU Monitor"
+msgstr ""
+
+#: configGeneral.qml:176
+msgid "Show the popup with details"
+msgstr ""
+
+#: configGeneral.qml:186
+msgid "Middle click refreshes immediately. Both actions are also in the right-click menu."
+msgstr ""
+
+#: configGeneral.qml:196
+msgid "Notifications:"
+msgstr ""
+
+#: configGeneral.qml:197
+msgid "Show desktop notifications"
+msgstr ""
+
+#: configGeneral.qml:203
+msgid "New psud events"
+msgstr ""
+
+#: configGeneral.qml:208
+msgid "Minimum event level:"
+msgstr ""
+
+#: configGeneral.qml:212 main.qml:226
+msgid "Information"
+msgstr ""
+
+#: configGeneral.qml:213 main.qml:125 main.qml:225
+msgid "Warning"
+msgstr ""
+
+#: configGeneral.qml:214 main.qml:224
+msgid "Critical"
+msgstr ""
+
+#: configGeneral.qml:222
+msgid "PSU connection lost and restored"
+msgstr ""
+
+#: configGeneral.qml:228
+msgid "psud not responding for over %1 s"
+msgstr ""
+
+#: configGeneral.qml:233
+msgid "At most one per type every:"
+msgstr ""
+
+#: configGeneral.qml:244
+msgid "Quiet hours:"
+msgstr ""
+
+#: configGeneral.qml:246
+msgid "Do not notify between"
+msgstr ""
+
+#: configGeneral.qml:259
+msgid "and"
+msgstr ""
+
+#: configGeneral.qml:272
+msgid "Critical notifications ignore quiet hours"
+msgstr ""
+
+#: configGeneral.qml:280
+msgid "Each widget instance notifies separately; enable notifications in one widget only. Plasma's Do Not Disturb mode also applies."
+msgstr ""
+
+#: configGeneral.qml:290
+msgid "Measurement sessions:"
+msgstr ""
+
+#: configGeneral.qml:291
+msgid "Show start/stop button in the popup"
+msgstr ""
+
+#: configGeneral.qml:296
+msgid "Profile of new sessions:"
+msgstr ""
+
+#: configGeneral.qml:310
+msgid "Starting or stopping a session is the only change the widget makes in psud (requires psud 1.8.0 without --api-read-only)."
+msgstr ""
+
+#: main.qml:89
+msgid "MSI PSU Power"
+msgstr ""
+
+#: main.qml:96
+msgid "MSI PSU: %1"
+msgstr ""
+
+#: main.qml:115
+msgid "Refresh now"
+msgstr ""
+
+#: main.qml:124
+msgid "Normal"
+msgstr ""
+
+#: main.qml:126
+msgid "Stale data"
+msgstr ""
+
+#: main.qml:127
+msgid "PSU disconnected"
+msgstr ""
+
+#: main.qml:128
+msgid "psud error"
+msgstr ""
+
+#: main.qml:129
+msgid "psud not running"
+msgstr ""
+
+#: main.qml:130
+msgid "Connecting…"
+msgstr ""
+
+#: main.qml:137
+msgid "just now"
+msgstr ""
+
+#: main.qml:138
+msgid "%1 s ago"
+msgid_plural "%1 s ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: main.qml:139
+msgid "%1 min ago"
+msgid_plural "%1 min ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: main.qml:140
+msgid "%1 h ago"
+msgid_plural "%1 h ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: main.qml:141
+msgid "unknown"
+msgstr ""
+
+#: main.qml:147
+msgid "No response from %1. Is psud.service running?"
+msgstr ""
+
+#: main.qml:148
+msgid "psud rejected the request (Host header). Use 127.0.0.1 or localhost in the API address."
+msgstr ""
+
+#: main.qml:149
+msgid "psud is overloaded (HTTP 503)."
+msgstr ""
+
+#: main.qml:150
+msgid "Endpoint not found. Is this the psud API address?"
+msgstr ""
+
+#: main.qml:151
+msgid "Unexpected response: %1"
+msgstr ""
+
+#: main.qml:152
+msgid "Invalid response from psud."
+msgstr ""
+
+#: main.qml:153
+msgid "psud cannot read or write its database."
+msgstr ""
+
+#: main.qml:154
+msgid "psud reports an error: %1"
+msgstr ""
+
+#: main.qml:157
+msgid "psud is running, but the PSU does not respond over USB (%1)."
+msgstr ""
+
+#: main.qml:158
+msgid "psud is running, but the PSU does not respond over USB."
+msgstr ""
+
+#: main.qml:159
+msgid "Waiting for the first sample."
+msgstr ""
+
+#: main.qml:160
+msgid "The last sample is from %1."
+msgstr ""
+
+#: main.qml:161
+msgid "The last sample failed validation; values may be wrong."
+msgstr ""
+
+#: main.qml:162
+msgid "psud reports degraded operation: %1"
+msgstr ""
+
+#: main.qml:163
+msgid "Some values are unusual."
+msgstr ""
+
+#: main.qml:212
+msgid "Power %1 · %2 · %3"
+msgstr ""
+
+#: main.qml:214
+msgid "Energy today: %1"
+msgstr ""
+
+#: main.qml:216
+msgid "Sample: %1"
+msgstr ""
+
+#: main.qml:218
+msgid "Source: simulator (not real PSU data)"
+msgstr ""
+
+#: main.qml:232
+msgid "Threshold"
+msgstr ""
+
+#: main.qml:233
+msgid "Unusual change"
+msgstr ""
+
+#: main.qml:234
+msgid "Communication"
+msgstr ""
+
+#: main.qml:235
+msgid "Invalid reading"
+msgstr ""
+
+#: main.qml:236
+msgid "No data"
+msgstr ""
+
+#: main.qml:237
+msgid "Service"
+msgstr ""
+
+#: main.qml:256
+msgid "%1 h %2 min"
+msgstr ""
+
+#: main.qml:257
+msgid "%1 min %2 s"
+msgstr ""
+
+#: main.qml:258
+msgid "%1 s"
+msgstr ""
+
+#: main.qml:268
+msgid "MSI PSU: %1 – %2"
+msgstr ""
+
+#: main.qml:275
+msgid "MSI PSU: %1 more event"
+msgid_plural "MSI PSU: %1 more events"
+msgstr[0] ""
+msgstr[1] ""
+
+#: main.qml:276
+msgid "%1. Grouped to avoid flooding; details in MSI PSU Monitor → Events."
+msgstr ""
+
+#: main.qml:280
+msgid "MSI PSU: PSU disconnected"
+msgstr ""
+
+#: main.qml:283
+msgid "MSI PSU: connection restored"
+msgstr ""
+
+#: main.qml:284
+msgid "psud reads the PSU again."
+msgstr ""
+
+#: main.qml:286
+msgid "MSI PSU: psud not responding"
+msgstr ""
+
+#: main.qml:287
+msgid "No response from %1 for over %2 s. Is psud.service running?"
+msgstr ""
+
+#: main.qml:291
+msgid "MSI PSU: psud is running again"
+msgstr ""
+
+#: main.qml:292
+msgid "The psud API responds again."
+msgstr ""
+
+#: main.qml:294
+msgid "MSI PSU"
+msgstr ""
+
+#: main.qml:360
+msgid "no response, or the session was already started or stopped elsewhere"
+msgstr ""
+
+#: main.qml:362
+msgid "Session change failed: %1"
+msgstr ""

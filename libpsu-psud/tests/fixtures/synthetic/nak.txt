@@ -1,0 +1,6 @@
+# NAK response (51 E0 FE, the rest zeros). Synthetic data.
+values P=130 EFF=88 T=35
+repeat 4
+nak
+values P=131 EFF=88 T=35
+repeat 1000

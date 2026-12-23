@@ -1,0 +1,25 @@
+# MSI MEG Ai1600T on Linux (MsiPsuSuite)
+
+> C library, daemon, local HTTP API, CLI, desktop application and KDE Plasma 6 widget for reading telemetry of the MSI MEG Ai1600T power supply (USB-HID 0db0:c9eb) on Linux. Works on Arch Linux; not tested on other systems. Created with the help of Claude Opus. The frame layout is a working hypothesis; the project is read-only towards the PSU.
+
+## Start here
+
+- [Instructions for LLMs](for-developers/LLM_INSTRUCTIONS.md): facts, rules, recipes
+- [Key files](for-developers/KEY_FILES.md): where everything is
+- [Using it in your project](for-developers/USING_IN_YOUR_PROJECT.md): HTTP, C and raw protocol examples
+- [Porting](for-developers/PORTING.md): other distributions, desktops, systems, PSU models
+
+## Reference
+
+- [HTTP API](docs/HTTP_API.md)
+- [USB protocol](docs/PROTOCOL_AI1600T.md)
+- [libpsu C API](docs/LIBPSU.md)
+- [Installation on Arch](docs/INSTALLATION_ARCH.md)
+- [Configuration](docs/CONFIGURATION.md)
+- [Simulator and tests](docs/TESTING.md)
+
+## Optional
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Development](docs/DEVELOPMENT.md)

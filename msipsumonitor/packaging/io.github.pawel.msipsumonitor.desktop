@@ -1,0 +1,36 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=MSI PSU Monitor
+Name[pl]=Monitor zasilacza MSI
+GenericName=Power supply telemetry
+GenericName[pl]=Telemetria zasilacza
+Comment=Monitor current power, temperatures and energy consumption
+Comment[pl]=Monitoruj moc, temperatury i zużycie energii zasilacza
+Exec=msipsumonitor %u
+TryExec=msipsumonitor
+Icon=io.github.pawel.msipsumonitor
+Terminal=false
+MimeType=x-scheme-handler/msipsumonitor;
+Categories=System;Monitor;
+Keywords=PSU;power;energy;telemetry;monitor;
+Keywords[pl]=zasilacz;moc;energia;telemetria;monitor;
+StartupNotify=true
+StartupWMClass=io.github.pawel.msipsumonitor
+SingleMainWindow=true
+Actions=events;sessions;diagnostics;
+
+[Desktop Action events]
+Name=Events
+Name[pl]=Zdarzenia
+Exec=msipsumonitor msipsumonitor://view/events
+
+[Desktop Action sessions]
+Name=Sessions
+Name[pl]=Sesje
+Exec=msipsumonitor msipsumonitor://view/sessions
+
+[Desktop Action diagnostics]
+Name=Diagnostics
+Name[pl]=Diagnostyka
+Exec=msipsumonitor msipsumonitor://view/diagnostics

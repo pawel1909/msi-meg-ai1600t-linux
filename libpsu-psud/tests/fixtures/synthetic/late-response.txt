@@ -1,0 +1,7 @@
+# A late response after a timeout. Without --usb-drain/--usb-retry it ends in
+# a reconnect (as in 1.2.0); with them the sample is recovered without one.
+values P=120 EFF=88 T=35
+repeat 4
+late
+values P=121 EFF=88 T=35
+repeat 1000

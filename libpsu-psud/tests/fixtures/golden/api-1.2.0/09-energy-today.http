@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: no-store
+Connection: close
+Content-Length: 436
+
+{"timezone":"Europe/Warsaw","energy":{"date_local":"2024-01-15","day_start_utc":1705273200,"day_end_utc":1705359600,"valid":true,"complete":false,"reported_energy_kwh":1,"estimated_input_energy_kwh":1.1,"reported_coverage_seconds":60,"input_coverage_seconds":60,"expected_seconds":48896,"reported_coverage_percent":0.122709,"input_coverage_percent":0.122709,"segment_count":60,"last_sample_utc":1705322090,"updated_at_utc":1705322096}}

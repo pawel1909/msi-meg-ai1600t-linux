@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: no-store
+Connection: close
+
+{"telemetry":[{"timestamp_utc":1705322000,"total_power_w":412.5,"efficiency_percent":92.25,"temperature_c":40.125,"voltage_12v":12.0469,"current_12v":30.5,"voltage_5v":5.02344,"current_5v":2.25,"voltage_3v3":3.30859,"current_3v3":1.5,"fan_rpm":800},{"timestamp_utc":1705322001,"total_power_w":0.000123457,"efficiency_percent":0,"temperature_c":-3.5,"voltage_12v":11.9688,"current_12v":-0.5,"voltage_5v":4.75,"current_5v":0,"voltage_3v3":3.135,"current_3v3":0,"fan_rpm":0},{"timestamp_utc":1705322002,"total_power_w":1600,"efficiency_percent":99.99,"temperature_c":89.5,"voltage_12v":12.6,"current_12v":133.25,"voltage_5v":5.25,"current_5v":21.75,"voltage_3v3":3.465,"current_3v3":19.5,"fan_rpm":2047},{"timestamp_utc":1705322003,"total_power_w":5000,"efficiency_percent":92,"temperature_c":40,"voltage_12v":12,"current_12v":30,"voltage_5v":5,"current_5v":2,"voltage_3v3":3.3,"current_3v3":1.5,"fan_rpm":800},{"timestamp_utc":1705322090,"total_power_w":1.23457e+08,"efficiency_percent":1e-07,"temperature_c":1e+21,"voltage_12v":12,"current_12v":30,"voltage_5v":5,"current_5v":2,"voltage_3v3":3.3,"current_3v3":1.5,"fan_rpm":800}]}

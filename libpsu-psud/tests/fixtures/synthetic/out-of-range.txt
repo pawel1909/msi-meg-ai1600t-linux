@@ -1,0 +1,8 @@
+# Quality flags. Synthetic data.
+values P=100 EFF=88 T=35
+values P=5000 EFF=88 T=35
+values P=100 EFF=88 T=35
+values P=100 EFF=88 T=35 V12=11.2
+values P=100 EFF=88 T=35 V5=0
+values P=100 EFF=88 T=35
+repeat 100

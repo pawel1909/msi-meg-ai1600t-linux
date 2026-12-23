@@ -1,0 +1,2 @@
+module org.kde.plasma.components
+import QtQuick.Controls auto
